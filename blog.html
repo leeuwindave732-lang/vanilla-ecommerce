@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Read the latest articles and insights from Novachronos. Stay updated with shopping tips, trends, and industry news.">
+    <meta name="keywords" content="blog, articles, shopping tips, ecommerce trends, Novachronos, fashion, electronics, sustainability">
+    <title>Blog - Novachronos</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛒</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dark_styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-left">
+            <div class="logo">
+                <img src="novachronos.png" alt="Novachronos Logo" class="logo-img">
+            </div>
+            <div class="search-bar">
+                <input type="text" class="search-input" placeholder="Search products...">
+                <button class="search-btn">🔍</button>
+            </div>
+        </div>
+        <div class="header-right">
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="cart">
+                <a href="cart.html">
+                    <button class="cart-btn">
+                        <span class="cart-icon">🛒</span>
+                        <span class="cart-count">0</span>
+                    </button>
+                </a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Blog Hero -->
+    <section class="blog-hero-section">
+        <div class="container">
+            <nav class="breadcrumb">
+                <a href="index.html">Home</a> /
+                <span>Blog</span>
+            </nav>
+            <div class="hero-content">
+                <h1 class="typography-display-2">Our Blog</h1>
+                <p class="typography-body-large">Stay informed with the latest trends, tips, and insights from the world of ecommerce. Discover shopping guides, product reviews, and industry news.</p>
+                <div class="hero-features">
+                    <div class="hero-feature">
+                        <div class="feature-icon">📝</div>
+                        <div class="feature-text">
+                            <h3>Expert Insights</h3>
+                            <p>In-depth analysis from industry professionals</p>
+                        </div>
+                    </div>
+                    <div class="hero-feature">
+                        <div class="feature-icon">🎯</div>
+                        <div class="feature-text">
+                            <h3>Practical Tips</h3>
+                            <p>Actionable advice for better shopping experiences</p>
+                        </div>
+                    </div>
+                    <div class="hero-feature">
+                        <div class="feature-icon">📈</div>
+                        <div class="feature-text">
+                            <h3>Latest Trends</h3>
+                            <p>Stay ahead with emerging ecommerce developments</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="blog-navigation">
+        <div class="container">
+            <div class="blog-filters">
+                <div class="blog-search">
+                    <div class="search-bar">
+                        <input type="text" class="search-input" id="blog-search" placeholder="Search articles...">
+                        <button class="search-btn" id="blog-search-btn">🔍</button>
+                    </div>
+                </div>
+                <div class="filter-controls">
+                    <div class="sort-options">
+                        <label for="sort-select">Sort by:</label>
+                        <select id="sort-select" class="sort-select">
+                            <option value="newest">Newest First</option>
+                            <option value="oldest">Oldest First</option>
+                            <option value="popular">Most Popular</option>
+                            <option value="trending">Trending</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="blog-categories">
+                <button class="category-filter active" data-category="all">
+                    <span class="filter-icon">📚</span>
+                    <span class="filter-text">All Posts</span>
+                </button>
+                <button class="category-filter" data-category="fashion trends">
+                    <span class="filter-icon">👗</span>
+                    <span class="filter-text">Fashion Trends</span>
+                </button>
+                <button class="category-filter" data-category="electronics guide">
+                    <span class="filter-icon">💻</span>
+                    <span class="filter-text">Electronics Guide</span>
+                </button>
+                <button class="category-filter" data-category="sustainable shopping">
+                    <span class="filter-icon">🌱</span>
+                    <span class="filter-text">Sustainable Shopping</span>
+                </button>
+                <button class="category-filter" data-category="shopping tips">
+                    <span class="filter-icon">💡</span>
+                    <span class="filter-text">Shopping Tips</span>
+                </button>
+                <button class="category-filter" data-category="product reviews">
+                    <span class="filter-icon">⭐</span>
+                    <span class="filter-text">Product Reviews</span>
+                </button>
+                <button class="category-filter" data-category="ecommerce trends">
+                    <span class="filter-icon">📈</span>
+                    <span class="filter-text">Ecommerce Trends</span>
+                </button>
+                <button class="category-filter" data-category="customer stories">
+                    <span class="filter-icon">👥</span>
+                    <span class="filter-text">Customer Stories</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="blog-posts">
+        <div class="container">
+            <div class="blog-posts-grid">
+                <!-- Static Blog Posts -->
+                <article class="blog-post-card" data-category="fashion trends">
+                    <div class="blog-image-container">
+                        <img src="blogImages/fashiontrends.webp" alt="Top 10 Fashion Trends to Watch in 2025" class="blog-post-image">
+                    </div>
+                    <div class="blog-post-info">
+                        <div class="blog-category">Fashion Trends</div>
+                        <h3 class="blog-post-title">Top 10 Fashion Trends to Watch in 2025</h3>
+                        <div class="blog-meta">
+                            <span class="blog-date">Dec 15, 2024</span>
+                            <span class="blog-author">By Novachronos Team</span>
+                            <span class="blog-read-time">8 min read</span>
+                        </div>
+                        <p class="blog-excerpt">As we step into 2025, the fashion world continues to evolve with innovative designs, sustainable materials, and inclusive sizing. Here are the top trends that are shaping the industry this year.</p>
+                        <div class="blog-tags">
+                            <span class="tag">Fashion</span>
+                            <span class="tag">Trends</span>
+                            <span class="tag">2025</span>
+                        </div>
+                    </div>
+                        <div class="blog-post-content">
+                        <p>Dive deeper into the fashion trends of 2025, including sustainable fabrics, inclusive sizing, and innovative designs that are revolutionizing the industry.</p>
+                    </div>
+                </article>
+
+                <article class="blog-post-card" data-category="electronics guide">
+                    <div class="blog-image-container">
+                        <img src="blogImages/electronicguides.jpg" alt="How to Choose the Right Electronics for Your Needs" class="blog-post-image">
+                    </div>
+                    <div class="blog-post-info">
+                        <div class="blog-category">Electronics Guide</div>
+                        <h3 class="blog-post-title">How to Choose the Right Electronics for Your Needs</h3>
+                        <div class="blog-meta">
+                            <span class="blog-date">Dec 10, 2024</span>
+                            <span class="blog-author">By Tech Expert</span>
+                            <span class="blog-read-time">6 min read</span>
+                        </div>
+                        <p class="blog-excerpt">With so many electronic devices on the market, choosing the right one can be overwhelming. Whether you're looking for a new smartphone, laptop, or smart home device, here are some key factors to consider.</p>
+                        <div class="blog-tags">
+                            <span class="tag">Electronics</span>
+                            <span class="tag">Guide</span>
+                            <span class="tag">Shopping</span>
+                        </div>
+                    </div>
+                    <div class="blog-post-content">
+                        <p>Learn about the essential features to look for in electronics, from battery life to compatibility, to make informed purchasing decisions.</p>
+                    </div>
+                </article>
+
+                <article class="blog-post-card" data-category="sustainable shopping">
+                    <div class="blog-image-container">
+                        <img src="blogImages/sustainableshopping.webp" alt="Sustainable Shopping: Making Eco-Friendly Choices" class="blog-post-image">
+                    </div>
+                    <div class="blog-post-info">
+                        <div class="blog-category">Sustainable Shopping</div>
+                        <h3 class="blog-post-title">Sustainable Shopping: Making Eco-Friendly Choices</h3>
+                        <div class="blog-meta">
+                            <span class="blog-date">Dec 5, 2024</span>
+                            <span class="blog-author">By Eco Advocate</span>
+                            <span class="blog-read-time">5 min read</span>
+                        </div>
+                        <p class="blog-excerpt">As consumers become more environmentally conscious, sustainable shopping has moved from niche to mainstream. Here's how you can make eco-friendly choices without compromising on quality or style.</p>
+                        <div class="blog-tags">
+                            <span class="tag">Sustainability</span>
+                            <span class="tag">Eco-Friendly</span>
+                            <span class="tag">Shopping</span>
+                        </div>
+                    </div>
+                    <div class="blog-post-content">
+                        <p>Explore tips for sustainable shopping, including choosing eco-friendly brands, reducing waste, and supporting ethical practices.</p>
+                    </div>
+                </article>
+
+                <article class="blog-post-card" data-category="shopping tips">
+                    <div class="blog-image-container">
+                        <img src="blogImages/shoppingtips.webp" alt="10 Essential Shopping Tips for Smart Online Buyers" class="blog-post-image">
+                    </div>
+                    <div class="blog-post-info">
+                        <div class="blog-category">Shopping Tips</div>
+                        <h3 class="blog-post-title">10 Essential Shopping Tips for Smart Online Buyers</h3>
+                        <div class="blog-meta">
+                            <span class="blog-date">Nov 28, 2024</span>
+                            <span class="blog-author">By Shopping Guru</span>
+                            <span class="blog-read-time">7 min read</span>
+                        </div>
+                        <p class="blog-excerpt">Online shopping has revolutionized the way we buy, but it also comes with its own set of challenges. Here are 10 essential tips to help you shop smarter and avoid common pitfalls.</p>
+                        <div class="blog-tags">
+                            <span class="tag">Tips</span>
+                            <span class="tag">Online Shopping</span>
+                            <span class="tag">Smart Buying</span>
+                        </div>
+                    </div>
+                    <div class="blog-post-content">
+                        <p>Master online shopping with these practical tips, from comparing prices to reading reviews and ensuring secure transactions.</p>
+                    </div>
+                </article>
+
+                <article class="blog-post-card" data-category="ecommerce trends">
+                    <div class="blog-image-container">
+                        <img src="blogImages/ecommercetrends.webp" alt="The Future of Ecommerce: AI, AR, and Personalization" class="blog-post-image">
+                    </div>
+                    <div class="blog-post-info">
+                        <div class="blog-category">Ecommerce Trends</div>
+                        <h3 class="blog-post-title">The Future of Ecommerce: AI, AR, and Personalization</h3>
+                        <div class="blog-meta">
+                            <span class="blog-date">Nov 15, 2024</span>
+                            <span class="blog-author">By Trend Analyst</span>
+                            <span class="blog-read-time">9 min read</span>
+                        </div>
+                        <p class="blog-excerpt">The ecommerce landscape is evolving rapidly with new technologies reshaping how we shop. AI, AR, and advanced personalization are at the forefront of this transformation.</p>
+                        <div class="blog-tags">
+                            <span class="tag">Ecommerce</span>
+                            <span class="tag">AI</span>
+                            <span class="tag">AR</span>
+                        </div>
+                    </div>
+                    <div class="blog-post-content">
+                        <p>Discover how AI, augmented reality, and personalization are changing the way we shop online and what it means for the future.</p>
+                    </div>
+                </article>
+
+                <article class="blog-post-card" data-category="customer stories">
+                    <div class="blog-image-container">
+                        <img src="blogImages/customerstories.jpg" alt="From Startup to Success: A Customer's Journey with Novachronos" class="blog-post-image">
+                    </div>
+                    <div class="blog-post-info">
+                        <div class="blog-category">Customer Stories</div>
+                        <h3 class="blog-post-title">From Startup to Success: A Customer's Journey with Novachronos</h3>
+                        <div class="blog-meta">
+                            <span class="blog-date">Nov 10, 2024</span>
+                            <span class="blog-author">By Sarah Johnson</span>
+                            <span class="blog-read-time">6 min read</span>
+                        </div>
+                        <p class="blog-excerpt">Meet Sarah, a small business owner who transformed her handmade jewelry business using Novachronos's platform. Her story is just one example of how our tools empower entrepreneurs.</p>
+                        <div class="blog-tags">
+                            <span class="tag">Success Story</span>
+                            <span class="tag">Entrepreneurship</span>
+                            <span class="tag">Novachronos</span>
+                        </div>
+                    </div>
+                    <div class="blog-post-content">
+                        <p>Read Sarah's inspiring journey from a small startup to a successful business, powered by Novachronos's innovative platform.</p>
+                    </div>
+                </article>
+
+                <article class="blog-post-card" data-category="electronics guide">
+                    <div class="blog-image-container">
+                        <img src="blogImages/electronicguides1.webp" alt="Advanced Electronics Buying Guide" class="blog-post-image">
+                    </div>
+                    <div class="blog-post-info">
+                        <div class="blog-category">Electronics Guide</div>
+                        <h3 class="blog-post-title">Advanced Electronics Buying Guide</h3>
+                        <div class="blog-meta">
+                            <span class="blog-date">Nov 5, 2024</span>
+                            <span class="blog-author">By Tech Guru</span>
+                            <span class="blog-read-time">8 min read</span>
+                        </div>
+                        <p class="blog-excerpt">Take your electronics knowledge to the next level with this advanced guide covering the latest tech innovations and buying strategies.</p>
+                        <div class="blog-tags">
+                            <span class="tag">Electronics</span>
+                            <span class="tag">Advanced</span>
+                            <span class="tag">Tech</span>
+                        </div>
+                    </div>
+                    <div class="blog-post-content">
+                        <p>Explore advanced topics in electronics shopping, including emerging technologies, warranty considerations, and long-term value assessments.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Novachronos</h4>
+                    <p>Your one-stop shop for everything</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe to our newsletter for the latest deals and updates.</p>
+                    <form class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Enter your email">
+                        <button type="submit" class="newsletter-btn">Subscribe</button>
+                    </form>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">📷</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Novachronos. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="blog.js"></script>
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover amazing products at NovaCart - your one-stop shop for electronics, fashion, jewelry, and more. Shop with ease and enjoy great prices.">
+    <meta name="keywords" content="ecommerce, online shopping, electronics, fashion, jewelry, home goods, NovaCart">
+    <title>NovaCart - Discover Amazing Products</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛒</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dark_styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-left">
+            <div class="logo">
+                <img src="novachronos.png" alt="NovaCart Logo" class="logo-img">
+            </div>
+            <div class="search-bar">
+                <input type="text" class="search-input" placeholder="Search products...">
+                <button class="search-btn">🔍</button>
+            </div>
+        </div>
+        <div class="header-right">
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+
+                </ul>
+            </nav>
+            <div class="cart">
+                <a href="cart.html">
+                    <button class="cart-btn">
+                        <span class="cart-icon">🛒</span>
+                        <span class="cart-count">0</span>
+                    </button>
+                </a>
+            </div>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="typography-display-2">Welcome to NovaCart</h1>
+                <p class="hero-subtitle typography-heading-3">Your Ultimate Destination for Quality Products</p>
+                <p class="typography-body-large">Discover amazing products from electronics to fashion, all at unbeatable prices. Shop with confidence and enjoy fast, reliable delivery.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" id="shop-now">Shop Now</button>
+                    <button class="btn-secondary" id="view-categories">View Categories</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="container">
+            <h3 class="typography-heading-1">Why Choose NovaCart?</h3>
+            <p class="section-subtitle typography-body">Discover the benefits of shopping with us</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🚚</div>
+                    <h4 class="typography-heading-4">Free Shipping</h4>
+                    <p class="typography-body">Enjoy free shipping on all orders over $50. Fast and reliable delivery worldwide.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h4 class="typography-heading-4">Secure Payment</h4>
+                    <p class="typography-body">Your payments are protected with industry-leading security measures.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">↩️</div>
+                    <h4 class="typography-heading-4">Easy Returns</h4>
+                    <p class="typography-body">Not satisfied? Return any item within 30 days for a full refund.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📞</div>
+                    <h4 class="typography-heading-4">24/7 Support</h4>
+                    <p class="typography-body">Our customer service team is here to help you anytime, anywhere.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products" id="products">
+        <div class="container">
+            <h3 class="typography-heading-1">Featured Products</h3>
+            <div class="products-grid" id="products-grid">
+                <!-- Featured products will be populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h3 class="typography-heading-1">What Our Customers Say</h3>
+            <p class="section-subtitle typography-body">Real reviews from satisfied shoppers</p>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text typography-body-large">NovaCart has transformed my shopping experience. The quality is outstanding and delivery is always on time!</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👤</div>
+                        <div class="author-info">
+                            <h5 class="typography-heading-6">Sarah Johnson</h5>
+                            <span class="typography-caption">Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text typography-body-large">Amazing selection and great prices. I love the user-friendly interface and fast checkout process.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👤</div>
+                        <div class="author-info">
+                            <h5 class="typography-heading-6">Mike Chen</h5>
+                            <span class="typography-caption">Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text typography-body-large">The customer service is exceptional. They helped me with my order and made sure everything was perfect.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👤</div>
+                        <div class="author-info">
+                            <h5 class="typography-heading-6">Emily Davis</h5>
+                            <span class="typography-caption">Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 class="typography-heading-1">About NovaCart</h3>
+                    <p class="section-subtitle typography-body-large">Your trusted online shopping destination</p>
+                    <p class="typography-body">At NovaCart, we're passionate about bringing you the best products at unbeatable prices. Founded in 2020, we've grown from a small startup to a leading ecommerce platform serving customers worldwide.</p>
+                    <p class="typography-body">Our mission is to make online shopping simple, secure, and enjoyable. We carefully curate our product selection to ensure quality and value, and our dedicated team works tirelessly to provide exceptional customer service.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h4 class="typography-display-3">10K+</h4>
+                            <p class="typography-body-small">Happy Customers</p>
+                        </div>
+                        <div class="stat">
+                            <h4 class="typography-display-3">50K+</h4>
+                            <p class="typography-body-small">Products Sold</p>
+                        </div>
+                        <div class="stat">
+                            <h4 class="typography-display-3">99%</h4>
+                            <p class="typography-body-small">Satisfaction Rate</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <span>📦</span>
+                        <p class="typography-body-large">Quality Products</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4 class="typography-heading-4">NovaCart</h4>
+                    <p class="typography-body">Your one-stop shop for everything</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="typography-heading-4">Quick Links</h4>
+                    <ul>
+                        <li><a href="#home" class="typography-link">Home</a></li>
+                        <li><a href="categories.html" class="typography-link">Categories</a></li>
+                        <li><a href="blog.html" class="typography-link">Blog</a></li>
+                        <li><a href="about.html" class="typography-link">About</a></li>
+                        <li><a href="contact.html" class="typography-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section newsletter">
+                    <h4 class="typography-heading-4">Stay Updated</h4>
+                    <p class="typography-body">Subscribe to our newsletter for the latest deals and updates.</p>
+                    <form class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Enter your email">
+                        <button type="submit" class="newsletter-btn typography-button">Subscribe</button>
+                    </form>
+                </div>
+                <div class="footer-section">
+                    <h4 class="typography-heading-4">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">📷</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="typography-body-small">&copy; 2025 NovaCart. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>

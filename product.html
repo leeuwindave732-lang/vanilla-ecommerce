@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View detailed product information at Novachronos. Explore features, reviews, and add to cart for quick purchase.">
+    <meta name="keywords" content="ecommerce, product details, online shopping, electronics, fashion, jewelry, home goods, Novachronos">
+    <title>Product - Novachronos</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛒</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dark_styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-left">
+            <div class="logo">
+                <img src="novachronos.png" alt="Novachronos Logo" class="logo-img">
+            </div>
+            <div class="search-bar">
+                <input type="text" class="search-input" placeholder="Search products...">
+                <button class="search-btn">🔍</button>
+            </div>
+        </div>
+        <div class="header-right">
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="cart">
+                <a href="cart.html">
+                    <button class="cart-btn">
+                        <span class="cart-icon">🛒</span>
+                        <span class="cart-count">0</span>
+                    </button>
+                </a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <section class="product-detail" id="product-detail">
+        <div class="container">
+            <nav class="breadcrumb">
+                <a href="index.html">Home</a> /
+                <a href="categories.html">Categories</a> /
+                <span id="breadcrumb-product">Product</span>
+            </nav>
+            <div class="content-with-sidebar">
+                <main class="main-content">
+                    <div class="product-detail-content" id="product-detail-content">
+                        <!-- Product details will be populated by JS -->
+                    </div>
+                </main>
+                <aside class="sidebar">
+                    <div class="sidebar-widget">
+                        <h4>Categories</h4>
+                        <ul class="category-list">
+                            <li><a href="categories.html?category=all">All Products</a></li>
+                            <li><a href="categories.html?category=electronics">Electronics</a></li>
+                            <li><a href="categories.html?category=jewelery">Jewelry</a></li>
+                            <li><a href="categories.html?category=men's clothing">Men's Clothing</a></li>
+                            <li><a href="categories.html?category=women's clothing">Women's Clothing</a></li>
+                        </ul>
+                    </div>
+                    <div class="sidebar-widget">
+                        <h4>Recent Posts</h4>
+                        <ul class="recent-posts">
+                            <li><a href="blog.html#post-1">Top 10 Fashion Trends 2025</a></li>
+                            <li><a href="blog.html#post-2">How to Choose the Right Electronics</a></li>
+                            <li><a href="blog.html#post-3">Sustainable Shopping Guide</a></li>
+                        </ul>
+                    </div>
+                    <div class="sidebar-widget">
+                        <h4>Newsletter</h4>
+                        <p>Subscribe to get the latest updates and offers.</p>
+                        <form class="sidebar-newsletter">
+                            <input type="email" placeholder="Your email" required>
+                            <button type="submit" class="btn-secondary">Subscribe</button>
+                        </form>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <section class="similar-products" id="similar-products">
+        <div class="container">
+            <h3>Similar Products</h3>
+            <div class="products-grid" id="similar-products-grid">
+                <!-- Similar products will be populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Novachronos</h4>
+                    <p>Your one-stop shop for everything</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe to our newsletter for the latest deals and updates.</p>
+                    <form class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Enter your email">
+                        <button type="submit" class="newsletter-btn">Subscribe</button>
+                    </form>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">📷</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Novachronos. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="product.js"></script>
+</body>
+</html>

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - NovaCart</title>
+    <link rel="stylesheet" href="dark_styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-left">
+            <div class="logo">
+                <img src="novachronos.png" alt="NovaCart Logo" class="logo-img">
+            </div>
+            <div class="search-bar">
+                <input type="text" class="search-input" placeholder="Search products...">
+                <button class="search-btn">🔍</button>
+            </div>
+        </div>
+        <div class="header-right">
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="cart">
+                <a href="cart.html">
+                    <button class="cart-btn">
+                        <span class="cart-icon">🛒</span>
+                        <span class="cart-count">0</span>
+                    </button>
+                </a>
+            </div>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="contact-hero-section">
+        <div class="container">
+            <nav class="breadcrumb">
+                <a href="index.html">Home</a> / <span>Contact Us</span>
+            </nav>
+            <div class="hero-content">
+                <h1 class="typography-display-2">Contact Us</h1>
+                <p class="typography-body-large">We're here to help! Get in touch with our team for support, questions, or feedback. Our customer service team is ready to assist you.</p>
+                <div class="contact-stats">
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Support</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">< 1hr</span>
+                        <span class="stat-label">Response Time</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="contact-page">
+        <div class="container">
+
+            <!-- Interactive Map Section -->
+            <section class="map-section">
+                <div class="section-header">
+                    <h2 class="typography-heading-2">Find Us</h2>
+                    <p class="typography-body">Visit our office or get directions to our location</p>
+                </div>
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <div class="map-overlay">
+                            <i class="fas fa-map-marked-alt"></i>
+                            <h3>Interactive Map</h3>
+                            <p>Click to view our location on Google Maps</p>
+                            <button class="btn-secondary map-btn">View on Google Maps</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3 class="typography-heading-3">Visit Us</h3>
+                        <p class="typography-body">123 Commerce Street<br>City, State 12345<br>United States</p>
+                        <a href="#" class="card-link">Get Directions</a>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-phone"></i>
+                        <h3 class="typography-heading-3">Call Us</h3>
+                        <p class="typography-body">Phone: (555) 123-4567<br>Fax: (555) 123-4568</p>
+                        <a href="tel:+15551234567" class="card-link">Call Now</a>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <h3 class="typography-heading-3">Email Us</h3>
+                        <p class="typography-body">General: contact@novacart.com<br>Support: support@novacart.com<br>Sales: sales@novacart.com</p>
+                        <a href="mailto:contact@novacart.com" class="card-link">Send Email</a>
+                    </div>
+                    <div class="contact-card business-hours">
+                        <i class="fas fa-clock"></i>
+                        <h3 class="typography-heading-3">Business Hours</h3>
+                        <div class="hours-list">
+                            <div class="hour-item">
+                                <span class="day">Monday - Friday:</span>
+                                <span class="time">9:00 AM - 6:00 PM</span>
+                            </div>
+                            <div class="hour-item">
+                                <span class="day">Saturday:</span>
+                                <span class="time">10:00 AM - 4:00 PM</span>
+                            </div>
+                            <div class="hour-item closed">
+                                <span class="day">Sunday:</span>
+                                <span class="time">Closed</span>
+                            </div>
+                        </div>
+                        <div class="status-indicator">
+                            <span class="status-dot open"></span>
+                            <span class="status-text">Currently Open</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-section">
+                    <div class="form-header">
+                        <h2 class="typography-heading-2">Send us a Message</h2>
+                        <p class="typography-body">We'd love to hear from you. Fill out the form below and we'll get back to you as soon as possible.</p>
+                    </div>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName" class="typography-label">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                                <span class="form-hint">Enter your first name</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName" class="typography-label">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                                <span class="form-hint">Enter your last name</span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="typography-label">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="form-hint">We'll use this to respond to your message</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject" class="typography-label">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="support">Technical Support</option>
+                                <option value="sales">Sales</option>
+                                <option value="returns">Returns & Exchanges</option>
+                                <option value="feedback">Feedback</option>
+                            </select>
+                            <span class="form-hint">Choose the most relevant category</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="typography-label">Message *</label>
+                            <textarea id="message" name="message" rows="6" required placeholder="Please enter your message here..."></textarea>
+                            <span class="form-hint">Tell us how we can help you</span>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn-primary">
+                                <i class="fas fa-paper-plane"></i>
+                                Send Message
+                            </button>
+                            <div class="form-status" id="formStatus"></div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <section class="faq-section">
+                <h2 class="typography-heading-2">Frequently Asked Questions</h2>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3 class="typography-heading-4">How long does shipping take?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p class="typography-body">Standard shipping typically takes 3-5 business days within the continental US. Express shipping is available for 1-2 business days. International shipping times vary by location.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3 class="typography-heading-4">What is your return policy?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p class="typography-body">We offer a 30-day return policy for most items. Items must be in their original condition and packaging. Some restrictions apply to certain products.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3 class="typography-heading-4">Do you offer international shipping?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p class="typography-body">Yes, we ship to most countries worldwide. Shipping costs and delivery times vary by location. Please check our shipping calculator for specific rates.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3 class="typography-heading-4">How can I track my order?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p class="typography-body">Once your order ships, you'll receive a tracking number via email. You can use this number on our website or the carrier's website to track your package.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4 class="typography-heading-4">NovaCart</h4>
+                    <p class="typography-body">Your modern e-commerce solution.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 class="typography-heading-4">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="typography-heading-4">Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="typography-heading-4">Contact</h4>
+                    <p class="typography-body">Email: contact@novacart.com</p>
+                    <p class="typography-body">Phone: (555) 123-4567</p>
+                    <p class="typography-body">Address: 123 Commerce St, City, State 12345</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="typography-body-small">&copy; 2024 NovaCart. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
